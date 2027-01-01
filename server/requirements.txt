@@ -1,4 +1,4 @@
-fastapi==0.162.0
+fastapi==0.170.3
 uvicorn==0.30.6
 python-dotenv==1.2.2
 groq==0.37.1
